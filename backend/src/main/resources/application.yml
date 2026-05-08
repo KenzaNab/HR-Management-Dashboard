@@ -1,0 +1,20 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: hr-dashboard
+  datasource:
+    url: jdbc:h2:mem:hrdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+jwt:
+  secret: hrDashboardSecretKey123456789012345678901234
+  expiration: 86400000
