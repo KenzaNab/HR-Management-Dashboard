@@ -25,6 +25,3 @@ npm install && npm start
 ```
 
 Backend: http://localhost:8080 · Frontend: http://localhost:3000
-
-## License
-MIT — Kenza Nabaghi
